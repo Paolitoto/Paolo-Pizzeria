@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="70" viewBox="0 0 70 70">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #efe5de;
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #1e275b;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M-0.013-.016H70.014V70.016H-0.013V-0.016Z"/>
+  <rect id="Rectangle_1_copie" data-name="Rectangle 1 copie" class="cls-2" x="35" y="35" width="35" height="35"/>
+  <rect id="Rectangle_1_copie_4" data-name="Rectangle 1 copie 4" class="cls-2" width="35" height="35"/>
+</svg>

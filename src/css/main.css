@@ -1,0 +1,39 @@
+/* Variables de thème globales */
+:root {
+  /* Polices */
+  --font-base: 'Lexend Deca', sans-serif;
+  --font-brand: 'Lexend Deca', sans-serif;
+  --font-section: 'Archivo Black', sans-serif;
+  --font-pizza-title: 'Lexend Deca', sans-serif;
+  --font-ingredients: 'Lexend Deca', sans-serif;
+  --font-modak: 'Modak', cursive;
+
+  /* Couleurs */
+  --red: #ed3d26;
+  --red-dark: #c0281f;
+  --green: #27ae60;
+  --green-dark: #229954;
+  --navy-1: #0f1f3a;
+  --navy-2: #1e275b;
+  --navy-3: #34495e;
+  --bg-light: #f5f5f5;
+  --bg-cream: #f5f0eb;
+  --text-light: #e0e6f6;
+  --text-muted: #95a5a6;
+  --black : #1e1f1e;
+}
+/* Reset CSS basique */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-base);
+  background-color: #fff;
+}
+
+#root {
+  min-height: 100vh;
+}

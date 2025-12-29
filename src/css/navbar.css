@@ -1,0 +1,151 @@
+/* Utilise les variables globales définies dans main.css */
+
+/* Navbar */
+.navbar {
+  background: white url('../assets/images/icons/motif1.png') repeat;
+  background-size:auto 100%;
+  padding: 0.5rem 0 1.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  font-family: "BBH Hegarty", sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-container {
+  margin: 0 ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem 0 0.3rem;
+}
+
+/* Menu burger */
+.burger-menu {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.6rem 0.8rem;
+  z-index: 1001;
+  transition: opacity 0.3s ease;
+}
+
+.burger-menu:hover {
+  opacity: 0.7;
+}
+
+.burger-menu img {
+  width: 26px;
+  height: 26px;
+  filter: brightness(0);
+  transition: filter 0.3s ease;
+}
+
+.burger-menu.active img {
+  filter: brightness(0);
+}
+
+/* Logo */
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: translateX(-50%) scale(1.08);
+}
+
+.logo h2 {
+  color: var(--red);
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin: 0;
+  font-family: "BBH Hegarty", sans-serif;
+}
+
+/* Menu déroulant */
+.nav-menu {
+  position: fixed;
+  top: 0;
+  left: -380px;
+  width: 380px;
+  height: 100vh;
+  background: var(--bg-cream);
+  transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-y: auto;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.nav-menu.active {
+  left: 0;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 4rem 2.5rem;
+}
+
+.nav-links li {
+  border-bottom: 1px solid var(--red);
+}
+
+.nav-links button {
+  display: block;
+  width: 100%;
+  padding: 1.2rem 0;
+  color: var(--red);
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+}
+
+.nav-links button:hover {
+  color: var(--red-dark);
+  padding-left: 0.5rem;
+}
+
+.nav-links button.active {
+  color: var(--red-dark);
+  font-weight: bold;
+}
+
+/* Panier */
+.cart {
+  display: flex;
+  color: var(--red);
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+.cart:hover {
+
+ 
+  border: 1px solid var(--red);
+  border-radius: 10px;
+}
+
+.cart-icon {
+  font-size: 1.4rem;
+}
+.cart-count {
+    font-size: 1.4rem;
+}
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 0 1rem 0 0.3rem;
+  }
+}

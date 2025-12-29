@@ -1,0 +1,11 @@
+/* Agrégateur CSS global */
+@import './main.css';
+@import './navbar.css';
+@import './categorynav.css';
+@import './hero.css';
+@import './products.css';
+@import './product-detail.css';
+@import './footer.css';
+@import './about.css';
+@import './contact.css';
+@import './cart.css';

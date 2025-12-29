@@ -1,0 +1,96 @@
+/* Barre de navigation des catégories */
+.category-nav {
+  position: sticky;
+  top: 77px;
+  background: var(--red);
+  border-bottom: none;
+  padding: 1rem 0;
+  z-index: 150;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.category-nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0 2rem;
+}
+
+/* Boutons de catégorie */
+.category-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: "BBH Hegarty", sans-serif;
+  font-size: 1rem;
+}
+
+.category-btn:hover {
+  border-bottom-color: #fff;
+  background: transparent;
+}
+
+.category-name {
+  font-weight: 400;
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* Couleurs spécifiques par catégorie */
+.pizza-btn:hover .category-name {
+  color: #f3f3f3;}
+
+.boisson-btn:hover .category-name {
+  color: #f3f3f3;
+}
+
+.dessert-btn:hover .category-name {
+  color: #f3f3f3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .category-nav {
+    top: 77px;
+    padding: 0.75rem 0;
+  }
+
+  .category-nav-container {
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0 1rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .category-btn {
+    flex: 0 0 auto;
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+    justify-content: center;
+  }
+
+  .category-name {
+    display: inline;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-nav-container {
+    gap: 0.5rem;
+  }
+
+  .category-btn {
+    padding: 0.5rem 0.9rem;
+  }
+}
